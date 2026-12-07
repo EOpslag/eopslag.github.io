@@ -434,7 +434,7 @@ const FAQ_ITEMS = [{
 }, {
   id: 'oplevering',
   q: 'Wanneer is de oplevering?',
-  a: 'De geplande oplevering is in December 2026. Bij aankoop ontvangt u de actuele planning en updates per fase.'
+  a: 'De geplande oplevering is in januari 2027. Bij aankoop ontvangt u de actuele planning en updates per fase.'
 }, {
   id: 'parkeren',
   q: 'Kan ik gratis parkeren bij mijn opslagbox?',
@@ -856,7 +856,7 @@ const PurchaseModal = ({
               </div>
               <div className="bg-[#1F2937] border border-orange-500/40 rounded-2xl p-5">
                 <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
-                  <div><h3 className="text-xl font-black text-white">14m2 ExtraOpslag Box</h3><p className="mt-3 text-sm text-gray-400">Oplevering december 2026</p></div>
+                  <div><h3 className="text-xl font-black text-white">14m2 ExtraOpslag Box</h3><p className="mt-3 text-sm text-gray-400">Oplevering januari 2027</p></div>
                   <div className="text-3xl font-black text-orange-500">Vanaf 34.000 euro</div>
                 </div>
                 <div className="mt-5 grid grid-cols-3 gap-2 text-center text-sm font-bold text-gray-200"><span className="rounded-xl bg-white/5 px-2 py-3">4m breed</span><span className="rounded-xl bg-white/5 px-2 py-3">3.5m diep</span><span className="rounded-xl bg-white/5 px-2 py-3">3.4m hoog</span></div>
@@ -901,7 +901,7 @@ const PurchaseModal = ({
                 <h2 id="purchase-modal-title" className="text-2xl font-black text-white">Controleer uw aanvraag</h2>
               </div>
               <div className="bg-[#1F2937] rounded-2xl p-6 space-y-3 text-sm">
-                <div className="flex justify-between gap-4 border-b border-white/10 pb-3"><span className="text-gray-400">Unit</span><strong className="text-white text-right">14m2, december 2026</strong></div>
+                <div className="flex justify-between gap-4 border-b border-white/10 pb-3"><span className="text-gray-400">Unit</span><strong className="text-white text-right">14m2, januari 2027</strong></div>
                 <div className="flex justify-between gap-4 border-b border-white/10 pb-3"><span className="text-gray-400">Prijs</span><strong className="text-white text-right">34.000 euro excl BTW</strong></div>
                 <div className="flex justify-between gap-4 border-b border-white/10 pb-3"><span className="text-gray-400">Naam</span><strong className="text-white text-right">{formData.firstName} {formData.lastName}</strong></div>
                 <div className="flex justify-between gap-4 border-b border-white/10 pb-3"><span className="text-gray-400">Email</span><strong className="text-white text-right break-all">{formData.email}</strong></div>
@@ -935,7 +935,7 @@ const PurchaseModal = ({
                 'Positievoorkeur': selectedLocation,
                 'Unit': '14m² ExtraOpslag Box',
                 'Prijs': 'Vanaf €34.000,- excl. BTW',
-                'Oplevering': 'December 2026',
+                'Oplevering': 'Januari 2027',
                 'Pagina': currentPageUrl(),
                 'Tijdstip': new Date().toLocaleString('nl-NL')
               };
@@ -1304,7 +1304,7 @@ const Hero = ({
             <div className="flex flex-wrap gap-2" aria-label="Kernpunten">
               <span className="rounded-full bg-orange-500/15 border border-orange-500/30 px-3 py-1 text-sm font-bold text-orange-300">14m2</span>
               <span className="rounded-full bg-orange-500/15 border border-orange-500/30 px-3 py-1 text-sm font-bold text-orange-300">Eigen eigendom</span>
-              <span className="rounded-full bg-orange-500/15 border border-orange-500/30 px-3 py-1 text-sm font-bold text-orange-300">Oplevering december 2026</span>
+              <span className="rounded-full bg-orange-500/15 border border-orange-500/30 px-3 py-1 text-sm font-bold text-orange-300">Oplevering januari 2027</span>
             </div>
           </div>
           <ul className="space-y-4">
@@ -1315,7 +1315,7 @@ const Hero = ({
           </ul>
           <div className="inline-flex items-center gap-2 mt-6 mb-3 bg-orange-500/8 border border-orange-500/20 rounded-full px-4 py-1.5">
             <span className="relative flex h-2.5 w-2.5"><span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-400 opacity-75"></span><span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-orange-500"></span></span>
-            <span className="text-sm font-semibold text-orange-300 tracking-wide">Oplevering December 2026</span>
+            <span className="text-sm font-semibold text-orange-300 tracking-wide">Oplevering januari 2027</span>
             <CalendarDays className="w-4 h-4 text-orange-400" />
           </div>
           <div className="flex flex-col sm:flex-row gap-4 pt-4">
@@ -2246,7 +2246,7 @@ const INLINE_BROCHURE_SPECS = [{
 }, {
   id: 'oplevering',
   label: 'Oplevering',
-  value: 'December 2026'
+  value: 'Januari 2027'
 }];
 const INLINE_BROCHURE_FEATURES = [{
   id: 'camera',
@@ -2362,7 +2362,7 @@ const INLINE_LEGAL_HIGHLIGHTS = [{
 }, {
   id: 'oplevering',
   label: 'Oplevering',
-  value: 'December 2026'
+  value: 'Januari 2027'
 }];
 const InlineParticleBackground = () => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -2530,7 +2530,7 @@ const InlineBrochureViewer = ({
               <p className="max-w-sm text-center text-sm font-medium text-gray-500"><span>Interactieve 3D box beschikbaar op extraopslag.nl</span></p>
             </div>
             <div className="mt-auto rounded-2xl bg-orange-500 p-5 text-center text-lg font-black text-white">
-              <span>14m² | 47.6m³ | 3.4m hoog | Eigen eigendom | Oplevering December 2026</span>
+              <span>14m² | 47.6m³ | 3.4m hoog | Eigen eigendom | Oplevering januari 2027</span>
             </div>
             <footer className="mt-8 flex flex-wrap justify-center gap-4 text-sm text-gray-400">
               <span>ExtraOpslag.nl</span>
