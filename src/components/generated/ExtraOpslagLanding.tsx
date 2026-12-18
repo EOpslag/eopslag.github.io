@@ -5,6 +5,12 @@ import brandingExteriorImg from '@/assets/images/branding-exterior.png';
 import unitFrontImg from '@/assets/images/unit-front.jpg';
 import interiorWideImg from '@/assets/images/interior-wide.jpg';
 import teamImg from '@/assets/images/team.jpg';
+import galleryCorridorImg from '@/assets/images/gallery-corridor.jpg';
+import galleryEntranceImg from '@/assets/images/gallery-entrance.jpg';
+import gallerySanitairImg from '@/assets/images/gallery-sanitair.jpg';
+import galleryLoungeImg from '@/assets/images/gallery-lounge.jpg';
+import galleryReceptionImg from '@/assets/images/gallery-reception.jpg';
+import galleryUnitsImg from '@/assets/images/gallery-units.jpg';
 import { TOTAL_UNITS, getUnitAvailability } from '@/lib/availability';
 
 // three.js + react-three-fiber are ~1 MB: load the 3D box only when the hero renders it, in its own chunk.
@@ -651,6 +657,42 @@ const FACILITY_GALLERY_ITEMS: FacilityGalleryItem[] = [{
   imageUrl: interiorWideImg,
   alt: 'Ruim interieur van de ExtraOpslag opslagbox',
   objectPosition: 'center top'
+}, {
+  id: 'gang-units',
+  label: 'Verwarmde binnengang met opslagunits',
+  imageUrl: galleryCorridorImg,
+  alt: 'Lange verlichte binnengang met afsluitbare opslagunits',
+  objectPosition: 'center center'
+}, {
+  id: 'entree-trap',
+  label: 'Entree met trap naar de 1e verdieping',
+  imageUrl: galleryEntranceImg,
+  alt: 'Entreehal met glazen toegangsdeur en trap naar de eerste verdieping',
+  objectPosition: 'center center'
+}, {
+  id: 'sanitair',
+  label: 'Sanitaire voorzieningen op locatie',
+  imageUrl: gallerySanitairImg,
+  alt: 'Nette sanitaire ruimte met wastafel en toilet',
+  objectPosition: 'center center'
+}, {
+  id: 'lounge',
+  label: 'Ontvangst- en loungeruimte',
+  imageUrl: galleryLoungeImg,
+  alt: 'Loungeruimte met zithoek en oranje receptiebalie',
+  objectPosition: 'center center'
+}, {
+  id: 'receptie',
+  label: 'Loungehoek bij de receptie',
+  imageUrl: galleryReceptionImg,
+  alt: 'Receptiehoek met oranje accentwand en sfeerverlichting',
+  objectPosition: 'center center'
+}, {
+  id: 'units-eigen-deur',
+  label: 'Opslagunits met eigen afsluitbare deur',
+  imageUrl: galleryUnitsImg,
+  alt: 'Binnenopslagunits met witte deuren en oranje accenten',
+  objectPosition: 'center center'
 }];
 const inputClass = 'dark-purchase-input bg-[#0F1117] text-white border border-white/10 focus:border-orange-500 focus:ring-1 focus:ring-orange-500 rounded-xl px-4 py-3 w-full transition-all outline-none placeholder:text-gray-500';
 const PurchaseModal = ({
